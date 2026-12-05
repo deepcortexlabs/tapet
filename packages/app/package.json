@@ -22,7 +22,7 @@
     "@tapet/protocol": "workspace:*",
     "ai": "^7.0.184",
     "ansi_up": "^6.0.6",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "highlight.js": "^11.12.0",
     "katex": "^0.18.10",
     "maplibre-gl": "^6.16.0",
